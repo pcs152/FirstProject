@@ -1,0 +1,8 @@
+* NGSPICE file created from magic_box_test.ext - technology: sky130A
+
+
+* Top level circuit magic_box_test
+
+C0 m1_0_0# VSUBS 2.5061f $ **FLOATING
+.end
+

@@ -1,0 +1,13 @@
+
+Subcircuit summary:
+Circuit 1: /home/to/eda/projects/magic_tes |Circuit 2: /home/to/eda/projects/magic_tes 
+-------------------------------------------|-------------------------------------------
+$ (1)                                      |$ (1)                                      
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+Cells have no pins;  pin matching not needed.
+Device classes /home/to/eda/projects/magic_test/magic_box_test.spice and /home/to/eda/projects/magic_test/magic_box_test_ref.spice are equivalent.
+Circuits match uniquely.

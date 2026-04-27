@@ -1,0 +1,1 @@
+/home/to/.ciel/sky130A/libs.tech/netgen/setup.tcl
